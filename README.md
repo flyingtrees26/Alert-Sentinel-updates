@@ -193,6 +193,17 @@ How loud each alert is:
 description, what to do, the area, who sent it, and when it starts and ends. You can have
 it read aloud again or copy the text. The last 50 alerts are kept, even after a restart.
 
+**🌙 Quiet hours** (under Send Test Alert): pick a time range, like 10:00 PM to 7:00 AM,
+and what still makes sound during it:
+- **Most dangerous only** (the default): things like a Tornado Warning, an emergency or an
+  evacuation still sound, take over the screen and play on your speakers.
+- **All warnings and emergencies.**
+- **Nothing:** everything is shown and logged quietly.
+
+Anything kept quiet shows up in the Alert Log marked *quiet hours*, phones on your Wi-Fi
+stay quiet too, and when quiet hours end a notification says how many alerts came in.
+Test alerts always play.
+
 Settings worth knowing (under Send Test Alert):
 - **Alert length:** 4 to 30 repeats.
 - **Take over screen during alerts (kiosk mode).**
@@ -204,6 +215,8 @@ Settings worth knowing (under Send Test Alert):
 
 **Google Home / Nest / Chromecast:** found automatically on your Wi-Fi. Check the ones
 that should sound alerts. TVs and Nest Hubs also show the alert on screen.
+Each one has a **Plays** setting: **All alerts**, **Warnings only**, or **Most dangerous
+only**, so for example the bedroom speaker only goes off for a Tornado Warning.
 When an alert comes in, the app gets each checked device ready one at a time (connected,
 screen open, alert loaded and paused), moving to the next only when the last one is ready.
 When they're all ready, it sends the alert to all of them (and this Mac) at the same moment.
