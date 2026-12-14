@@ -217,6 +217,8 @@ Settings worth knowing (under Send Test Alert):
 that should sound alerts. TVs and Nest Hubs also show the alert on screen.
 Each one has a **Plays** setting: **All alerts**, **Warnings only**, or **Most dangerous
 only**, so for example the bedroom speaker only goes off for a Tornado Warning.
+To silence an alert from a speaker or TV, tap pause or stop on a Nest Hub's screen, or
+say **"Hey Google, stop"**. The alert goes silent everywhere, just like pressing Esc.
 When an alert comes in, the app gets each checked device ready one at a time (connected,
 screen open, alert loaded and paused), moving to the next only when the last one is ready.
 When they're all ready, it sends the alert to all of them (and this Mac) at the same moment.
