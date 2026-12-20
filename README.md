@@ -143,8 +143,8 @@ its Dock icon → **Options → Keep in Dock**.
    *"Windows protected your PC"*, click **More info** → **Run anyway**. (That warning
    shows for any script downloaded from the internet.)
 3. Wait for it to finish. The first run downloads a few hundred MB. No administrator
-   password is needed. It opens Alert Sentinel and adds it to the **Start Menu** and
-   your **Desktop**.
+   password is needed. It opens Alert Sentinel and adds it to the **Start Menu** (right-click it in the
+   taskbar → **Pin to taskbar** to keep it handy).
 
 The first time, Windows Firewall may ask whether Alert Sentinel (or Electron) can use
 your network: tick **Private networks** and click **Allow**, so speakers and phones on
