@@ -164,7 +164,8 @@ Esc works even when another app is in front.
 
 How loud each alert is:
 - **Warnings and emergencies** (Tornado Warning, Flash Flood Warning…): full siren every round.
-- **Watches** (Tornado Watch…) and civil/law-enforcement notices: siren for 2 rounds, then silent captions.
+- **Watches** (Tornado Watch, Flood Watch…): the two-tone alert every round.
+- **Safety alerts** (Shelter in Place, Law Enforcement Warning, Civil Emergency…): sound for 2 rounds, then go silent for your safety and show silent captions, since a loud phone or speaker could give someone away.
 - **Statements, advisories and outlooks** (Special Weather Statement, Dense Fog Advisory…): shown and logged quietly, no siren.
 
 **Alert Log:** click any alert to see its full transcript: what was read aloud, the full
