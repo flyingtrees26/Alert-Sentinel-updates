@@ -189,6 +189,11 @@ How loud each alert is:
 - **Watches** (Tornado Watch, Flood Watch…): the two-tone alert every round.
 - **Safety alerts** (Shelter in Place, Law Enforcement Warning, Civil Emergency…): sound for 2 rounds, then go silent for your safety and show silent captions, since a loud phone or speaker could give someone away.
 - **Statements, advisories and outlooks** (Special Weather Statement, Dense Fog Advisory…): shown and logged quietly, no siren.
+- **"This watch has been replaced / cancelled"** messages: logged quietly, no siren and no notification.
+
+Each alert plays once. If the weather service sends it again or updates it, it's only
+logged until the alert ends, even if the app restarts. Updates to the most dangerous
+alerts (like a Tornado Warning) still play, since they can mean a confirmed tornado.
 
 **Alert Log:** click any alert to see its full transcript: what was read aloud, the full
 description, what to do, the area, who sent it, and when it starts and ends. You can have
@@ -220,6 +225,10 @@ Each one has a **Plays** setting: **All alerts**, **Warnings only**, or **Most d
 only**, so for example the bedroom speaker only goes off for a Tornado Warning.
 To silence an alert from a speaker or TV, tap pause or stop on a Nest Hub's screen, or
 say **"Hey Google, stop"**. The alert goes silent everywhere, just like pressing Esc.
+**👪 Guests mode** (next to Alert volume): company over? Pick **TVs quiet for 2 hours**,
+**4 hours**, or **until 8 AM tomorrow**. TVs then only play the most dangerous alerts
+(tornado, emergencies, evacuations). Speakers, Nest Hubs and this computer still play
+everything, and Guests mode turns itself off when the time is up.
 When an alert comes in, the app gets each checked device ready one at a time (connected,
 screen open, alert loaded and paused), moving to the next only when the last one is ready.
 When they're all ready, it sends the alert to all of them (and this Mac) at the same moment.
